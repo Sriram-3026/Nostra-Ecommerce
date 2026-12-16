@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nostra - Fashion & Lifestyle</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- Offer Bar -->
+    <div class="offer-bar">
+        <p>Sign Up and <b>GET 20% OFF</b> for your first Order <i id="offer-close" class="fa-solid fa-xmark" style="margin-left: 15px; cursor: pointer;"></i></p>
+    </div>
+
+    <!-- Main Navbar -->
+    <nav class="navbar">
+        <a href="index.html" class="navbar-logo">
+        <img src="./Nostra Shopping Bag Logo.png" alt="Nostra Logo">
+        </a>
+    
+        <div class="navbar-links">
+            <p class="navbar-link"><a href="index.html">Home</a></p>
+            <p class="navbar-link"><a href="#new-arrival">New Arrival</a></p>
+            <p class="navbar-link"><a href="#most-wanted">Most Wanted</a></p>
+            <p class="navbar-link"><a href="collection.html">Collections</a></p>
+            <p class="navbar-link"><a href="contact.html">Contact Us</a></p>
+        </div>
+        <div class="navbar-menu-toggle" onclick="showNavbar()">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </nav>
+
+    <!-- Side Navbar (Mobile) -->
+    <div class="side-navbar">
+        <p style="text-align: right;" onclick="closeNavbar()">
+            <i class="fa-solid fa-xmark"></i>
+        </p>
+        <div class="side-navbar-links">
+            <p class="side-navbar-link"><a href="index.html">Home</a></p>
+            <p class="side-navbar-link"><a href="#new-arrival">New Arrival</a></p>
+            <p class="side-navbar-link"><a href="#most-wanted">Most Wanted</a></p>
+            <p class="side-navbar-link"><a href="collection.html">Collections</a></p>
+            <p class="side-navbar-link"><a href="contact.html">Contact Us</a></p>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <div class="header">
+        <div>
+            <h1>Level up your style</h1>
+            <p>With our stunning Summer & Festive Collections</p>
+            <a href="collections.html"><button class="header-button">Shop Now <i class="fa-solid fa-arrow-right"></i></button></a>
+        </div>
+        <div>
+            <img class="header-image" src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=500&q=80" alt="Fashion Banner">
+        </div>
+    </div>
+
+    <!-- Service Section -->
+    <div class="service">
+        <div class="service-container-1">
+            <div>
+                <h2>We Provide Best</h2>
+                <h2>Customer Experience</h2>
+            </div>
+            <div>
+                <p>|| We ensure that our customer have the best shopping experience</p>
+            </div>
+        </div>
+
+        <div class="service-container-2">
+            <div>
+                <i class="fa-regular fa-face-smile"></i>
+                <h4>Satisfaction Guarantee</h4>
+                <p>100% original products with easy 7-day return policy.</p>
+            </div>
+            <div>
+                <i class="fa-solid fa-shirt"></i>
+                <h4>New Arrival Everyday</h4>
+                <p>Fresh trends updated weekly to keep your wardrobe sharp.</p>
+            </div>
+            <div>
+                <i class="fa-solid fa-truck-fast"></i>
+                <h4>Fast & Free Shipping</h4>
+                <p>Quick delivery across India on all orders above ₹999.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- New Arrival -->
+    <div id="new-arrival" class="section-padding">
+        <h2>New Arrival</h2>
+        <div class="new-arrival">
+            <div class="new-arrival-container">
+                <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=300&q=80" alt="Shirt">
+                <a href="collections.html"><button>Shop Now <i class="fa-solid fa-arrow-right"></i></button></a>
+            </div>
+            <div class="new-arrival-container">
+                <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=300&q=80" alt="Dress">
+                <a href="collections.html"><button>Shop Now <i class="fa-solid fa-arrow-right"></i></button></a>
+            </div>
+            <div class="new-arrival-container">
+                <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=300&q=80" alt="Jacket">
+                <a href="collections.html"><button>Shop Now <i class="fa-solid fa-arrow-right"></i></button></a>
+            </div>
+            <div class="new-arrival-container">
+                <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=300&q=80" alt="Denim">
+                <a href="collections.html"><button>Shop Now <i class="fa-solid fa-arrow-right"></i></button></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Most Wanted -->
+    <div id="most-wanted" class="section-padding">
+        <h2>Most Wanted</h2>
+        <div class="new-arrival">
+            <div class="new-arrival-container">
+                <span class="sale-badge">Sale</span>
+                <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=300&q=80" alt="Tee">
+                <a href="collections.html"><button>Shop Now <i class="fa-solid fa-arrow-right"></i></button></a>
+            </div>
+            <div class="new-arrival-container">
+                <span class="sale-badge">Sale</span>
+                <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=300&q=80" alt="Coat">
+                <a href="collections.html"><button>Shop Now <i class="fa-solid fa-arrow-right"></i></button></a>
+            </div>
+            <div class="new-arrival-container">
+                <span class="sale-badge">Sale</span>
+                <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=300&q=80" alt="Graphic Tee">
+                <a href="collections.html"><button>Shop Now <i class="fa-solid fa-arrow-right"></i></button></a>
+            </div>
+            <div class="new-arrival-container">
+                <span class="sale-badge">Sale</span>
+                <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=300&q=80" alt="Black Shirt">
+                <a href="collections.html"><button>Shop Now <i class="fa-solid fa-arrow-right"></i></button></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Newsletter -->
+    <div class="news">
+        <h2>Join our News Letter</h2>
+        <p>Signup for our email newspaper to get exclusive discounts, updates, and more</p>
+        <div>
+            <input type="email" class="search" placeholder="Enter your email...">
+        </div>
+        <div>
+            <button>Subscribe <i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        <div class="footer-container">
+            <div class="footer-box-1">
+                <h2 class="headingText">Nostra</h2>
+                <p>The standard chunk of fashion excellence. Crafted for comfort, styled for confidence.</p>
+                <div class="footer-icon-container">
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-twitter"></i>
+                    <i class="fa-brands fa-facebook"></i>
+                </div>
+            </div>
+        </div>
+        <p style="margin-top: 20px;">@ 2026 Nostra.com</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

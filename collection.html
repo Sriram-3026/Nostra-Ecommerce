@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collections - Nostra</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <a href="index.html" class="navbar-logo">
+            <img src="./nostra_logo.png" alt="Nostra Logo">
+        </a>
+        <div class="navbar-links">
+            <p class="navbar-link"><a href="index.html">Home</a></p>
+            <p class="navbar-link"><a href="index.html#new-arrival">New Arrival</a></p>
+            <p class="navbar-link"><a href="index.html#most-wanted">Most Wanted</a></p>
+            <p class="navbar-link"><a href="collection.html">Collections</a></p>
+            <p class="navbar-link"><a href="contact.html">Contact Us</a></p>
+        </div>
+        <div class="navbar-menu-toggle" onclick="showNavbar()">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </nav>
+
+    <!-- Side Navbar -->
+    <div class="side-navbar">
+        <p style="text-align: right;" onclick="closeNavbar()">
+            <i class="fa-solid fa-xmark"></i>
+        </p>
+        <div class="side-navbar-links">
+            <p class="side-navbar-link"><a href="index.html">Home</a></p>
+            <p class="side-navbar-link"><a href="collection.html">Collections</a></p>
+            <p class="side-navbar-link"><a href="contact.html">Contact Us</a></p>
+        </div>
+    </div>
+
+    <!-- Collections Main Section -->
+    <div class="collections-container">
+        <!-- Filter Sidebar -->
+        <div class="filter-section">
+            <h3>Occasion</h3>
+            <div class="filter-group">
+                <label><input type="checkbox" class="filter-checkbox" value="summer"> Summer</label>
+                <label><input type="checkbox" class="filter-checkbox" value="party"> Party</label>
+                <label><input type="checkbox" class="filter-checkbox" value="casual"> Casual</label>
+            </div>
+
+            <h3>Colors</h3>
+            <div class="filter-group">
+                <label><input type="checkbox" class="filter-checkbox" value="red"> Red</label>
+                <label><input type="checkbox" class="filter-checkbox" value="blue"> Blue</label>
+                <label><input type="checkbox" class="filter-checkbox" value="white"> White</label>
+                <label><input type="checkbox" class="filter-checkbox" value="black"> Black</label>
+            </div>
+
+            <h3>Arrivals</h3>
+            <div class="filter-group">
+                <label><input type="checkbox" class="filter-checkbox" value="new"> New</label>
+                <label><input type="checkbox" class="filter-checkbox" value="old"> Old</label>
+            </div>
+        </div>
+
+        <!-- Product Section -->
+        <div class="product-section">
+            <div class="collections-toolbar">
+                <form class="product-search" onsubmit="return false;">
+                    <input type="text" id="search" placeholder="Search products (e.g., Shirt, Denim, Hoodie)...">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </form>
+
+                <select id="sort-select" class="sort-dropdown">
+                    <option value="default">Sort By: Featured</option>
+                    <option value="price-low">Price: Low to High</option>
+                    <option value="price-high">Price: High to Low</option>
+                    <option value="name-az">Name: A to Z</option>
+                </select>
+
+                <button type="button" id="wishlist-filter-btn" class="wishlist-filter-btn">
+                    <i class="fa-solid fa-heart"></i>
+                    Wishlist (<span id="wishlist-count">0</span>)
+                </button>
+            </div>
+
+            <div class="products" id="products">
+                <div class="products-box" data-tags="summer white new" data-id="prod-1" data-price="799">
+                    <button type="button" class="wishlist-btn" aria-label="Add to wishlist">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+                    <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=300&q=80"
+                        alt="White Shirt">
+                    <p>White Cotton T-Shirt</p>
+                    <span>₹799</span>
+                </div>
+
+                <div class="products-box" data-tags="casual black new" data-id="prod-2" data-price="1999">
+                    <button type="button" class="wishlist-btn" aria-label="Add to wishlist">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+                    <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=300&q=80"
+                        alt="Black Shirt">
+                    <p>Black Casual Shirt</p>
+                    <span>₹1,299</span>
+                </div>
+
+                <div class="products-box" data-tags="party red new" data-id="prod-3" data-price="1499">
+                    <button type="button" class="wishlist-btn" aria-label="Add to wishlist">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+                    <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=300&q=80"
+                        alt="Floral Shirt">
+                    <p>Red Floral Party Shirt</p>
+                    <span>₹1,499</span>
+                </div>
+
+                <div class="products-box" data-tags="casual blue old" data-id="prod-4" data-price="1899">
+                    <button type="button" class="wishlist-btn" aria-label="Add to wishlist">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+                    <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=300&q=80"
+                        alt="Blue Jeans">
+                    <p>Classic Blue Denim</p>
+                    <span>₹1,899</span>
+                </div>
+
+                <div class="products-box" data-tags="summer blue new" data-id="prod-5" data-price="699">
+                    <button type="button" class="wishlist-btn" aria-label="Add to wishlist">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+                    <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=300&q=80"
+                        alt="Summer Tee">
+                    <p>Blue Graphic Summer Tee</p>
+                    <span>₹699</span>
+                </div>
+
+                <div class="products-box" data-tags="party black old" data-id="prod-6" data-price="2999">
+                    <button type="button" class="wishlist-btn" aria-label="Add to wishlist">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+                    <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=300&q=80"
+                        alt="Leather Jacket">
+                    <p>Black Biker Jacket</p>
+                    <span>₹2,999</span>
+                </div>
+
+                <div class="products-box" data-tags="casual black new" data-id="prod-7" data-price="1099">
+                    <button type="button" class="wishlist-btn" aria-label="Add to wishlist">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+                    <img src="./emc_t-shirt.jpeg" alt="Cotton Tshirt">
+                    <p>Black EMC Tshirt</p>
+                    <span>₹1,099</span>
+                </div>
+            </div>
+            <p id="no-results" style="display: none; text-align: center; margin-top: 30px; font-weight: 600;">No
+                matching products found.</p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        <div class="footer-container">
+            <div class="footer-box-1">
+                <h2 class="headingText">Nostra</h2>
+                <p>The standard chunk of fashion excellence. Crafted for comfort, styled for confidence.</p>
+                <div class="footer-icon-container">
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-twitter"></i>
+                    <i class="fa-brands fa-facebook"></i>
+                </div>
+            </div>
+        </div>
+        <p style="margin-top: 20px;">@ 2026 Nostra.com</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
